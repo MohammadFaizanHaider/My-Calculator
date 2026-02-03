@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Lobster&family=Pacifico&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    display: flex;
+    justify-content: center;
+    margin-top: 100px;
+    font-family: "Roboto", sans-serif;
+}
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: black;
+    width: 301px;
+    height: 450px;
+    border-radius: 8px;
+    box-shadow: 0 0 25px black;
+}
+.row1{
+    margin: 8px 0;
+}
+.b1{
+    padding: 10px;
+    margin: 0 3px;
+    border: 2px solid black;
+    border-radius: 50%;
+    font-size: 24px;
+    cursor: pointer;
+    width: 53px;
+}
+.inp{
+    padding-block: 30px;
+    padding-inline: 42px;
+    background: rgb(91, 90, 90);
+    backdrop-filter: blur(8px);
+    color: white;
+    border: 2px solid black;
+    border-radius: 8px;
+}
