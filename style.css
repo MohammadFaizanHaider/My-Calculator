@@ -41,10 +41,6 @@ body{
     font-size:38px;
     padding-right:20px;
     margin-bottom:15px;
-
-    /* width:100%; */
-    /* border:none; */
-    /* outline:none; */
     background:transparent;
     color:white;
     text-align:right;
@@ -74,31 +70,21 @@ body{
     transform:scale(.95);
 }
 
-/* Operators */
-
 .row1 button:last-child{
     background:#ff9800;
 }
-
-/* AC */
 
 .row1:nth-child(2) button:nth-child(2){
     background:#e53935;
 }
 
-/* Delete */
-
 .row1:nth-child(2) button:nth-child(1){
     background:#444;
 }
 
-/* % */
-
 .row1:nth-child(2) button:nth-child(3){
     background:#444;
 }
-
-/* Numbers */
 
 .row1:nth-child(3) .b1,
 .row1:nth-child(4) .b1,
@@ -107,16 +93,12 @@ body{
     background:#303134;
 }
 
-/* Operator color again */
-
 .row1:nth-child(3) button:last-child,
 .row1:nth-child(4) button:last-child,
 .row1:nth-child(5) button:last-child,
 .row1:nth-child(6) button:last-child{
     background:#ff9800;
 }
-
-/* Zero button */
 
 .row1:last-child button:nth-child(2){
     border-radius:35px;
@@ -125,7 +107,6 @@ body{
     width:100%;
     background:#252629;
     border-radius:15px;
-    /* padding:10px 15px; */
     margin-bottom:15px;
 }
 

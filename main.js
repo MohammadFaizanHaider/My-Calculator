@@ -8,8 +8,6 @@ Array.from(buttons).forEach((button) => {
     button.addEventListener("click", (e) => {
 
         let value = e.target.closest("button").innerText;
-
-        // Equal
         if (value == "=") {
 
             try {
@@ -23,8 +21,6 @@ Array.from(buttons).forEach((button) => {
             }
 
         }
-
-        // AC
         else if (value == "AC") {
 
             string = "";
@@ -32,8 +28,6 @@ Array.from(buttons).forEach((button) => {
             display.value = "";
 
         }
-
-        // Delete
         else if (e.target.closest("button").querySelector("i")) {
 
             string = string.slice(0, -1);
@@ -46,54 +40,36 @@ Array.from(buttons).forEach((button) => {
             catch {
                 display.value = "";
             }
-
         }
-
         // +/- (abhi skip)
         else if (value == "+/-") {
-
             if (string != "") {
-
                 if (string[0] == "-") {
                     string = string.slice(1);
                 } else {
                     string = "-" + string;
                 }
-
                 expression.innerHTML = string;
-
                 try {
                     display.value = eval(string);
                 }
                 catch {
                     display.value = "";
                 }
-
             }
-
         }
-
-        // Other buttons
         else {
-
             string += value;
-
             expression.innerHTML = string;
-
             try {
                 display.value = eval(string);
             }
             catch {
                 display.value = "";
             }
-
         }
-
     });
 });
-
-
-// Keyboard Support
 
 document.addEventListener("keydown", (e) => {
 
